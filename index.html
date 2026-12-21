@@ -211,6 +211,22 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
 }
 </style>
 <link rel="stylesheet" href="cinematics.css">
+<style>
+.ficha { display:grid; grid-template-columns:repeat(3,1fr); gap:1.6vh 1.4vw; margin-top:1vh; }
+.ficha div { border:1px solid var(--linea); border-top:2px solid var(--acento); padding:1.8vh 1.2vw 2.2vh; min-height:19vh; background:rgba(10,13,16,.5); }
+.ficha b { display:block; font-family:var(--mono); font-size:clamp(11px,.95vw,14px); letter-spacing:.14em; color:var(--acento); font-weight:600; margin-bottom:1vh; }
+.ficha h3 { font-size:clamp(18px,1.9vw,28px); font-weight:600; letter-spacing:-.02em; margin-bottom:.8vh; }
+.ficha p { font-size:clamp(14px,1.25vw,19px); line-height:1.4; color:var(--papel-suave); }
+.matriz { display:grid; grid-template-columns:auto 1fr 1fr; grid-template-rows:1fr 1fr auto; gap:1.4vh 1vw; margin-top:1vh; height:58vh; }
+.matriz .eje { font-family:var(--mono); font-size:clamp(11px,.95vw,14px); letter-spacing:.14em; text-transform:uppercase; color:var(--papel-suave); display:flex; align-items:center; justify-content:center; }
+.matriz .eje.v { writing-mode:vertical-rl; rotate:180deg; grid-row:1 / 3; }
+.matriz .eje.h { grid-column:2 / 4; }
+.matriz .q { border:1px solid var(--linea); padding:2.4vh 1.6vw; display:flex; flex-direction:column; justify-content:center; }
+.matriz .q h3 { font-size:clamp(22px,2.6vw,40px); font-weight:600; letter-spacing:-.03em; }
+.matriz .q p { font-size:clamp(14px,1.3vw,20px); color:var(--papel-suave); margin-top:.8vh; }
+.matriz .q.go { border-color:var(--acento); background:rgba(108,180,255,.1); } .matriz .q.go h3 { color:var(--acento); }
+.matriz .q.no h3 { color:var(--papel-suave); }
+</style>
 </head>
 <body>
 
@@ -268,8 +284,50 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
   <div class="src">Fuente: METR, noviembre de 2026 · tareas que la IA completa la mitad de las veces · discontinua: tendencia, no medida</div>
 </section>
 
+<!-- ============ LO NUEVO ============ -->
+<section class="slide chapter" data-mark="II" data-chapter="II · Lo nuevo"><div class="inner">
+  <div class="kicker">Modelos, funciones y herramientas</div>
+  <div class="gigante">Lo <strong>nuevo.</strong></div>
+</div></section>
+
+<section class="slide impact" data-chapter="Skydive" data-title="Skydive"><div class="inner">
+  <div class="kicker" style="justify-content:center">OpenAI · Skydive · 14 de diciembre</div>
+  <div class="statement">Le hablas.<br><strong>Y maneja tu ordenador.</strong></div>
+  <div class="sub">Ve tu pantalla en directo. Una tarea que tardaba 11 minutos, ahora tarda 2.</div>
+  <div class="src-line">Medición de OpenAI · en Europa, solo en el plan Business Premium</div>
+</div></section>
+
+<section class="slide steps" data-chapter="Agentes que no esperan" data-title="Agentes que no esperan"><div class="inner">
+  <div class="kicker">Agentes que no esperan a que les preguntes</div>
+  <ul class="lista compact">
+    <li class="step"><span class="n">DUET<br>ANTHROPIC</span>Te manda un resumen cada mañana y revisa tus aplicaciones cada pocas horas.<span class="meta">Pide permiso antes de enviar, pagar, firmar o borrar.</span></li>
+    <li class="step"><span class="n">DOTS<br>OPENAI</span>Agentes dentro de ChatGPT, cada uno con su propio ordenador y navegador.</li>
+    <li class="step"><span class="n">INSTINCT</span>Un agente al que escribes un mensaje o llamas por teléfono.</li>
+    <li class="step"><span class="n">MUSE<br>META</span>El agente personal de Meta.</li>
+  </ul>
+</div></section>
+
+<section class="slide steps" data-chapter="Modelos de diciembre" data-title="Modelos de diciembre"><div class="inner">
+  <div class="kicker">Solo en diciembre</div>
+  <ul class="lista compact">
+    <li class="step"><span class="n">GPT-6.3 ASTRA<br>OPENAI</span>Entiende audio y vídeo. Trabaja solo más de 24 horas en un problema.</li>
+    <li class="step"><span class="n">LIVE TRANSLATE<br>GOOGLE</span>Traduce la voz en directo, en más de 70 idiomas.</li>
+    <li class="step"><span class="n">GLIMMER 1.5<br>META</span>Un modelo abierto que también entiende vídeo.</li>
+    <li class="step"><span class="n">ERGO<br>AMAZON</span>El primer modelo abierto de Amazon.</li>
+  </ul>
+</div></section>
+
+<section class="slide steps" data-chapter="Donde ya trabajáis" data-title="Donde ya trabajáis"><div class="inner">
+  <div class="kicker">Y dentro de lo que ya usáis</div>
+  <ul class="lista">
+    <li class="step"><span class="n">CORREO Y<br>HOJAS</span>El agente de Gemini, dentro de Gmail y Sheets.</li>
+    <li class="step"><span class="n">EN LA<br>MUÑECA</span>Claude, en el Apple Watch.</li>
+    <li class="step"><span class="n">EN VUESTRO<br>SECTOR</span>Pilot vende un «contable de IA» que cierra el mes <strong>sin intervención humana.</strong><span class="meta">Según la propia empresa.</span></li>
+  </ul>
+</div></section>
+
 <!-- ============ USOS LOCOS ============ -->
-<section class="slide chapter" data-mark="II" data-chapter="II · GPT-6.3 Astra"><div class="inner">
+<section class="slide chapter" data-mark="III" data-chapter="III · GPT-6.3 Astra"><div class="inner">
   <div class="kicker">Salió el 11 de diciembre</div>
   <div class="gigante">Diez días con <strong>GPT-6.3 Astra.</strong></div>
   <div class="sub">Lo que la gente ha hecho con él.</div>
@@ -280,37 +338,56 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
   <div class="statement">Le ponen la grabación de un coche.<br><strong>Dice qué avería tiene.</strong></div>
   <div class="src-line">@monospodcast · 14 de diciembre</div>
 </div></section>
+<section class="slide film" data-title="Vídeo · Mecánico de oídas"><video src="video/mecanico.mp4" preload="metadata" playsinline></video><div class="hint">▶ PULSA PARA REPRODUCIR · 0:57</div></section>
 <section class="slide impact steps" data-title="Sin teclado"><div class="inner">
   <div class="kicker" style="justify-content:center">02 · Sin teclado</div>
   <div class="statement">Teclea sobre la mesa, sin teclado.<br><strong>Sabe lo que quería escribir.</strong></div>
   <div class="src-line">@localghost · 16 de diciembre</div>
 </div></section>
+<section class="slide film" data-title="Vídeo · Sin teclado"><video src="video/teclado.mp4" preload="metadata" playsinline></video><div class="hint">▶ PULSA PARA REPRODUCIR · 0:22</div></section>
 <section class="slide impact steps" data-title="El cubilete"><div class="inner">
   <div class="kicker" style="justify-content:center">03 · El cubilete</div>
   <div class="statement">Agitan un dado dentro de un cubilete.<br><strong>Dice qué ha salido sin verlo.</strong></div>
   <div class="src-line">@quimedesu · 16 de diciembre</div>
 </div></section>
+<section class="slide film" data-title="Vídeo · El cubilete"><video src="video/cubilete.mp4" preload="metadata" playsinline></video><div class="hint">▶ PULSA PARA REPRODUCIR · 0:08</div></section>
 <section class="slide impact steps" data-title="La contraseña"><div class="inner">
   <div class="kicker" style="justify-content:center">04 · La contraseña</div>
   <div class="statement">Un vídeo de alguien desbloqueando el móvil, con la pantalla tapada.<br><strong>Acierta la contraseña 4 de cada 5 veces.</strong></div>
   <div class="src-line">@Intelligence_ai · 16 de diciembre</div>
 </div></section>
+<section class="slide film" data-title="Vídeo · La contraseña"><video src="video/contrasena.mp4" preload="metadata" playsinline></video><div class="hint">▶ PULSA PARA REPRODUCIR · 0:30</div></section>
 <section class="slide impact steps" data-title="La trituradora"><div class="inner">
   <div class="kicker" style="justify-content:center">05 · La trituradora</div>
   <div class="statement">Un documento triturado y una foto de los trozos.<br><strong>Lo reconstruye.</strong></div>
   <div class="src-line">@WatcherGuru · 15 de diciembre</div>
 </div></section>
+<section class="slide film" data-title="Vídeo · La trituradora"><video src="video/trituradora.mp4" preload="metadata" playsinline></video><div class="hint">▶ PULSA PARA REPRODUCIR · 1:02</div></section>
+<section class="slide impact" data-title="El tenis"><div class="inner">
+  <div class="kicker" style="justify-content:center">06 · El tenis</div>
+  <div class="statement">Una sola cámara y el sonido de la raqueta.<br><strong>Reconstruye la bola en 3D, bote a bote.</strong></div>
+  <div class="src-line">Demostración de OpenAI · 11 de diciembre</div>
+</div></section>
+<section class="slide impact" data-title="La clase de guitarra"><div class="inner">
+  <div class="kicker" style="justify-content:center">07 · La clase de guitarra</div>
+  <div class="statement">Un directo de Jimi Hendrix de 1969.<br><strong>Lo convierte en una clase de guitarra, con tablatura.</strong></div>
+</div></section>
 <section class="slide impact steps" data-title="La taza de café"><div class="inner">
-  <div class="kicker" style="justify-content:center">06 · La taza de café</div>
+  <div class="kicker" style="justify-content:center">08 · La taza de café</div>
   <div class="statement">Un vídeo sin sonido de una taza de café.<br><strong>Adivina la canción que sonaba.</strong></div>
-  <div class="redflag step">Los lectores de X la marcaron como falsa. No todo lo que circula es verdad.</div>
   <div class="src-line">@theteknosaur · 20 de diciembre</div>
 </div></section>
+<section class="slide film" data-title="Vídeo · La taza de café"><video src="video/cafe.mp4" preload="metadata" playsinline></video><div class="hint">▶ PULSA PARA REPRODUCIR · 0:29</div></section>
+<section class="slide impact"><div class="inner">
+  <div class="statement">Los lectores de X la marcaron como falsa.<br><strong class="crt-coral" style="color:var(--coral)">No todo lo que circula es verdad.</strong></div>
+</div></section>
 <section class="slide impact" data-chapter="El beso de Poseidón" data-title="El beso de Poseidón"><div class="inner">
-  <div class="kicker" style="justify-content:center">07 · Y el mejor</div>
+  <div class="kicker" style="justify-content:center">09 · Y el mejor</div>
   <div class="gigante">El beso de <span class="crt-accent" data-text="Poseidón" aria-hidden="true">Poseidón</span>.</div>
   <div class="sub">La salpicadura del inodoro. Tiene nombre.</div>
 </div></section>
+
+<section class="slide film" data-title="Vídeo · El beso de Poseidón"><video src="video/poseidon.mp4" preload="metadata" playsinline></video><div class="hint">▶ PULSA PARA REPRODUCIR · 0:30</div></section>
 
 <section class="slide steps" data-title="El beso de Poseidón · resultado"><div class="inner">
   <div class="kicker">Lo que hizo GPT-6.3 Astra</div>
@@ -327,9 +404,9 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
 </div></section>
 
 <!-- ============ VUESTRO NEGOCIO ============ -->
-<section class="slide chapter" data-mark="III" data-chapter="III · Vuestro negocio"><div class="inner">
+<section class="slide chapter" data-mark="IV" data-chapter="IV · Explorar"><div class="inner">
   <div class="kicker">Laboral, fiscal y contable</div>
-  <div class="gigante">Casos de uso <strong>radicales.</strong></div>
+  <div class="gigante">Explorar: casos de uso <strong>radicales.</strong></div>
 </div></section>
 
 <section class="slide impact" data-title="7 de cada 10"><div class="inner">
@@ -369,15 +446,78 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
   </ul>
 </div></section>
 
+<section class="slide" data-chapter="La ficha" data-title="La ficha"><div class="inner">
+  <div class="kicker">Una ficha por caso</div>
+  <div class="ficha">
+    <div><b>1 · SITUACIÓN</b><h3>¿Qué servicio o qué problema?</h3><p>Escrito como una pregunta.</p></div>
+    <div><b>2 · QUIÉN GANA</b><h3>¿Quién sale ganando y cómo?</h3><p>El cliente, el equipo, +Suárez.</p></div>
+    <div><b>3 · CAMBIO</b><h3>¿Más barato, mejor o distinto?</h3><p>Marcad uno.</p></div>
+    <div><b>4 · LA IA</b><h3>¿Qué hace la IA? ¿Qué no?</h3><p>Y con qué datos.</p></div>
+    <div><b>5 · RIESGOS</b><h3>¿Qué puede salir mal?</h3><p>¿Quién lo comprueba y quién firma?</p></div>
+    <div><b>6 · PRIMER PASO</b><h3>¿Qué hacemos en enero?</h3><p>Algo que quepa en una semana.</p></div>
+  </div>
+</div></section>
+
 <section class="slide steps" data-chapter="Ahora vosotros" data-title="Ahora vosotros"><div class="inner">
   <div class="kicker">Ahora vosotros · en grupos</div>
   <ul class="lista">
     <li class="step"><span class="n">01</span>Elegid un servicio que vendéis hoy.</li>
-    <li class="step"><span class="n">02</span>¿Qué parte hace ya una IA? ¿Y dentro de un año?</li>
-    <li class="step"><span class="n">03</span>Diseñad la versión radical: <strong>cómo sería si abrierais +Suárez mañana.</strong></li>
+    <li class="step"><span class="n">02</span>Diseñad la versión radical: <strong>cómo sería si abrierais +Suárez mañana.</strong></li>
+    <li class="step"><span class="n">03</span>Rellenad la ficha. Una por caso.</li>
     <li class="step"><span class="n">04</span>Contadla en dos minutos.</li>
   </ul>
 </div></section>
+
+<!-- ============ PRIORIZAR ============ -->
+<section class="slide chapter" data-mark="V" data-chapter="V · Priorizar"><div class="inner">
+  <div class="kicker">De todas las fichas, ¿cuál primero?</div>
+  <div class="gigante"><strong>Priorizar.</strong></div>
+</div></section>
+
+<section class="slide steps" data-title="Dos notas por ficha"><div class="inner">
+  <div class="kicker">Dos notas por ficha · del 1 al 5</div>
+  <ul class="lista">
+    <li class="step"><span class="n">VALOR</span>¿Cuánto gana el cliente o +Suárez si funciona?</li>
+    <li class="step"><span class="n">FACILIDAD</span>¿Podemos probarlo en enero, con lo que ya tenemos?</li>
+  </ul>
+</div></section>
+
+<section class="slide" data-chapter="La matriz" data-title="La matriz"><div class="inner">
+  <div class="kicker">Colocad cada ficha</div>
+  <div class="matriz">
+    <div class="eje v">Valor →</div>
+    <div class="q"><h3>Preparar</h3><p>Mucho valor, difícil. Para el segundo trimestre.</p></div>
+    <div class="q go"><h3>Empezar ya</h3><p>Mucho valor, fácil.</p></div>
+    <div class="q no"><h3>Descartar</h3><p>Poco valor, difícil.</p></div>
+    <div class="q"><h3>Si sobra tiempo</h3><p>Poco valor, fácil.</p></div>
+    <div class="eje h">Facilidad →</div>
+  </div>
+</div></section>
+
+<!-- ============ IMPLANTAR ============ -->
+<section class="slide chapter" data-mark="VI" data-chapter="VI · Implantar"><div class="inner">
+  <div class="kicker">Del papel a enero</div>
+  <div class="gigante"><strong>Implantar.</strong></div>
+</div></section>
+
+<section class="slide steps" data-title="Cuatro cosas"><div class="inner">
+  <div class="kicker">Para el caso elegido</div>
+  <ul class="lista">
+    <li class="step"><span class="n">UN CASO</span>El primero de la matriz. Solo uno.</li>
+    <li class="step"><span class="n">UN<br>RESPONSABLE</span>Con nombre y apellido.</li>
+    <li class="step"><span class="n">UNA MEDIDA</span>Horas, errores o días. Antes y después.</li>
+    <li class="step"><span class="n">UNA FECHA</span>A los 30 días: seguir, cambiar o parar.</li>
+  </ul>
+</div></section>
+
+<section class="slide steps" data-title="Dos reglas"><div class="inner">
+  <div class="kicker">Dos reglas desde el primer día</div>
+  <ul class="lista">
+    <li class="step"><span class="n">LOS DATOS</span>Los datos de clientes, solo en cuentas de empresa.</li>
+    <li class="step"><span class="n">LA FIRMA</span>La IA prepara. <strong>Una persona de +Suárez firma.</strong></li>
+  </ul>
+</div></section>
+
 
 <!-- ============ CIERRE ============ -->
 <section class="slide material-scene sand-scene" data-chapter="Cierre" data-title="Arena"><img class="material-still" src="img/sand-cinematic.jpg" alt="Un grano de cuarzo entre la arena, iluminado en ámbar"></section>

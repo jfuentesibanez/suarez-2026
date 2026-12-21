@@ -226,6 +226,29 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
 .matriz .q p { font-size:clamp(14px,1.3vw,20px); color:var(--papel-suave); margin-top:.8vh; }
 .matriz .q.go { border-color:var(--acento); background:rgba(108,180,255,.1); } .matriz .q.go h3 { color:var(--acento); }
 .matriz .q.no h3 { color:var(--papel-suave); }
+.trio { display:grid; grid-template-columns:repeat(3,1fr); gap:2.6vw; margin-top:3vh; }
+.trio div { border-top:3px solid var(--linea); padding-top:1.6vh; }
+.trio small { display:block; font-family:var(--mono); font-size:clamp(11px,1vw,14px); letter-spacing:.14em; text-transform:uppercase; color:var(--papel-suave); margin-bottom:.8vh; }
+.trio b { display:block; font-size:clamp(24px,2.8vw,42px); font-weight:600; line-height:1.1; }
+.trio span { display:block; margin-top:1.5vh; font-size:clamp(14px,1.4vw,21px); line-height:1.3; color:var(--papel-suave); }
+.trio .good { border-color:var(--acento); } .trio .good b { color:var(--acento); }
+.anat { margin-top:2vh; }
+.stack { display:flex; height:8vh; gap:2px; }
+.stack span { position:relative; color:#fff; font-size:clamp(10px,1.05vw,16px); font-weight:600; padding:.6vh .5vw; overflow:hidden; line-height:1.15; }
+.stack span em { display:block; font-style:normal; font-weight:400; opacity:.85; font-size:.85em; }
+.stack .a1 { background:#3d5068; font-size:clamp(9px,.86vw,13px); letter-spacing:-.02em; padding-inline:.3vw; } .stack .a2 { background:#6e7b87; } .stack .a3 { background:#0460a9; } .stack .a4 { background:#2f8ee0; } .stack .a5 { background:var(--coral); }
+.stack.out { margin-top:3vh; } .stack .b1 { background:#14967f; } .stack .b2 { background:#5fd39a; color:#0f1215; overflow:visible; white-space:nowrap; } .stack .b0 { background:transparent; }
+.stack-l { display:flex; justify-content:space-between; margin-top:.8vh; font-size:clamp(12px,1.15vw,17px); color:var(--papel-suave); }
+.stack-l .q { color:var(--coral); font-weight:700; visibility:hidden; }
+.anat:has(.a5.on) .stack-l .q { visibility:visible; }
+.stack .seg { transition:background .5s,color .5s; opacity:1 !important; transform:none !important; visibility:visible !important; }
+.stack .seg:not(.on) { background:#22282e !important; color:transparent !important; }
+.stack .seg:not(.on) em { color:transparent !important; }
+.bucle { display:grid; grid-template-columns:repeat(4,1fr); gap:1.2vw; margin-top:4vh; }
+.bucle div { border:1px solid var(--linea); border-top:2px solid var(--acento); padding:2.2vh 1.2vw; }
+.bucle b { display:block; font-family:var(--mono); font-size:clamp(11px,.95vw,14px); letter-spacing:.14em; color:var(--acento); margin-bottom:1vh; }
+.bucle h3 { font-size:clamp(20px,2.2vw,34px); font-weight:600; letter-spacing:-.02em; }
+.bucle p { font-size:clamp(14px,1.25vw,19px); color:var(--papel-suave); margin-top:.8vh; line-height:1.35; }
 </style>
 </head>
 <body>
@@ -286,12 +309,12 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
 
 <!-- ============ LO NUEVO ============ -->
 <section class="slide chapter" data-mark="II" data-chapter="II · Lo nuevo"><div class="inner">
-  <div class="kicker">Modelos, funciones y herramientas</div>
+  <div class="kicker">Herramientas, funciones y modelos</div>
   <div class="gigante">Lo <strong>nuevo.</strong></div>
 </div></section>
 
-<section class="slide impact" data-chapter="Skydive" data-title="Skydive"><div class="inner">
-  <div class="kicker" style="justify-content:center">OpenAI · Skydive · 14 de diciembre</div>
+<section class="slide impact" data-chapter="Computer use · Skydive" data-title="Skydive"><div class="inner">
+  <div class="kicker" style="justify-content:center">Computer use · OpenAI Skydive · 14 de diciembre</div>
   <div class="statement">Le hablas.<br><strong>Y maneja tu ordenador.</strong></div>
   <div class="sub">Ve tu pantalla en directo. Una tarea que tardaba 11 minutos, ahora tarda 2.</div>
   <div class="src-line">Medición de OpenAI · en Europa, solo en el plan Business Premium</div>
@@ -305,6 +328,36 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
     <li class="step"><span class="n">INSTINCT</span>Un agente al que escribes un mensaje o llamas por teléfono.</li>
     <li class="step"><span class="n">MUSE<br>META</span>El agente personal de Meta.</li>
   </ul>
+</div></section>
+
+<section class="slide impact steps" data-chapter="Tareas programadas" data-title="Tareas programadas"><div class="inner">
+  <div class="kicker" style="justify-content:center">Tareas programadas</div>
+  <div class="statement">Le dices cuándo.<br><strong>Y lo hace solo, cada día.</strong></div>
+  <div class="sub step">«Cada mañana a las ocho, lee el BOE y dime qué afecta a mis clientes.»</div>
+</div></section>
+
+<section class="slide steps" data-chapter="Voz" data-title="Voz"><div class="inner">
+  <div class="kicker">Voz</div>
+  <ul class="lista">
+    <li class="step"><span class="n">ELEVENLABS<br>VOICE DESIGN 4</span>Describes una voz con palabras. <strong>Y la crea,</strong> con su acento.</li>
+    <li class="step"><span class="n">ELEVENLABS<br>DOBLAJE</span>Dobla un vídeo a más de 90 idiomas, con la voz original.</li>
+    <li class="step"><span class="n">NUANCE LABS<br>EMMA Y NORA</span>Una videollamada con una persona que no existe.<span class="meta">Escucha y habla a la vez, como en una conversación.</span></li>
+  </ul>
+</div></section>
+
+<section class="slide steps" data-chapter="Imagen y vídeo" data-title="Imagen y vídeo"><div class="inner">
+  <div class="kicker">Imagen y vídeo</div>
+  <ul class="lista">
+    <li class="step"><span class="n">NANO BANANA 3<br>GOOGLE</span>Edita una imagen por capas, objeto a objeto. Hasta 8K.</li>
+    <li class="step"><span class="n">HEYGEN<br>EN CHATGPT</span>Un vídeo con presentador, sin salir del chat.</li>
+    <li class="step"><span class="n">FLOW<br>GOOGLE</span>Vídeo a partir de un texto.</li>
+  </ul>
+</div></section>
+
+<section class="slide impact steps" data-chapter="Vibe coding" data-title="Vibe coding"><div class="inner">
+  <div class="kicker" style="justify-content:center">Vibe coding</div>
+  <div class="statement">Describes la aplicación que necesitas.<br><strong>Y esa tarde la tienes.</strong></div>
+  <div class="sub step">Sin saber programar: una calculadora de finiquitos, un portal para recoger facturas, un panel por cliente.</div>
 </div></section>
 
 <section class="slide steps" data-chapter="Modelos de diciembre" data-title="Modelos de diciembre"><div class="inner">
@@ -403,8 +456,68 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
   <div class="statement">Si ha rediseñado el inodoro,<br><strong>¿qué hará con una asesoría?</strong></div>
 </div></section>
 
+<!-- ============ POR DENTRO ============ -->
+<section class="slide chapter" data-mark="IV" data-chapter="IV · Por dentro"><div class="inner">
+  <div class="kicker">Profundización técnica</div>
+  <div class="gigante">Por <strong>dentro.</strong></div>
+  <div class="sub">Qué se paga, cómo trabaja un agente y cómo se comprueba.</div>
+</div></section>
+
+<section class="slide steps" data-chapter="Tokenomics" data-title="Anatomía de una llamada"><div class="inner">
+  <div class="kicker">Anatomía de una llamada · lo que se paga cada vez</div>
+  <div class="anat">
+    <div class="stack">
+      <span style="flex:.9;order:5" class="seg a5 step"></span>
+      <span style="flex:3;order:1" class="seg a1 step">Instrucciones<em>3.000</em></span>
+      <span style="flex:5;order:2" class="seg a2 step">Herramientas<em>5.000</em></span>
+      <span style="flex:20;order:3" class="seg a3 step">Historial<em>20.000</em></span>
+      <span style="flex:20;order:4" class="seg a4 step">Documentos<em>20.000</em></span>
+    </div>
+    <div class="stack-l"><span>Entrada · 48.200 tokens</span><span class="q">La pregunta · 200</span></div>
+    <div class="stack out"><span style="flex:1.5;order:2" class="seg b2 step">Respuesta<em>1.500</em></span><span style="flex:4;order:1" class="seg b1 step">Razonamiento<em>4.000</em></span><span style="flex:42.7;order:3" class="b0"></span></div>
+    <div class="stack-l"><span>Salida · 5.500 tokens, a 5 veces el precio de la entrada</span></div>
+  </div>
+  <div class="sub step">La pregunta ocupa el 0,4 % de la entrada. <strong>Lo demás es diseño.</strong></div>
+  <div class="src-line">Cifras ilustrativas · un agente con herramientas, a mitad de una conversación</div>
+</div></section>
+
+<section class="slide steps" data-title="Cuánto cuesta una buena pregunta"><div class="inner">
+  <div class="kicker">¿Cuánto cuesta una buena pregunta?</div>
+  <div class="trio">
+    <div class="step"><small>Pregunta suelta</small><b>1 céntimo</b><span>Dos líneas de pregunta, una página de respuesta.</span></div>
+    <div class="good step"><small>Encargo con contexto</small><b>13 céntimos</b><span>40 páginas de documentos, dos de respuesta.</span></div>
+    <div class="step"><small>Agente, una hora</small><b>3–13 €</b><span>Lee, busca y vuelve a leer.</span></div>
+  </div>
+  <div class="src-line">Precio de API de un modelo de frontera · noviembre de 2026</div>
+</div></section>
+
+<section class="slide impact steps" data-title="El precio cae, la factura sube"><div class="inner">
+  <div class="statement">El precio por token cae cada año.<br><strong>Y la factura sube.</strong></div>
+  <div class="sub step">Más barato significa más uso. <strong>Presupuestad por tarea, no por token.</strong></div>
+</div></section>
+
+<section class="slide steps" data-chapter="Loops" data-title="Loops"><div class="inner">
+  <div class="kicker">Loops · cómo trabaja un agente</div>
+  <div class="statement">Un agente no responde una vez. <strong>Repite hasta acabar.</strong></div>
+  <div class="bucle">
+    <div class="step"><b>1 · PIENSA</b><h3>Decide el siguiente paso</h3></div>
+    <div class="step"><b>2 · ACTÚA</b><h3>Usa una herramienta</h3><p>Abre un fichero, busca, calcula.</p></div>
+    <div class="step"><b>3 · COMPRUEBA</b><h3>Mira el resultado</h3></div>
+    <div class="step"><b>4 · REPITE</b><h3>Vuelve al paso 1</h3><p>Cada vuelta paga la llamada entera.</p></div>
+  </div>
+</div></section>
+
+<section class="slide steps" data-chapter="Evals" data-title="Evals"><div class="inner">
+  <div class="kicker">Evals · ¿cómo sabes que lo hace bien?</div>
+  <ul class="lista">
+    <li class="step"><span class="n">EL EXAMEN</span>Veinte casos reales con la respuesta correcta.<span class="meta">Veinte nóminas que ya habéis revisado.</span></li>
+    <li class="step"><span class="n">CUÁNDO</span>Cada vez que cambia algo: el modelo, las instrucciones, el convenio.</li>
+    <li class="step"><span class="n">EL RESULTADO</span><strong>Una nota. No una impresión.</strong></li>
+  </ul>
+</div></section>
+
 <!-- ============ VUESTRO NEGOCIO ============ -->
-<section class="slide chapter" data-mark="IV" data-chapter="IV · Explorar"><div class="inner">
+<section class="slide chapter" data-mark="V" data-chapter="V · Explorar"><div class="inner">
   <div class="kicker">Laboral, fiscal y contable</div>
   <div class="gigante">Explorar: casos de uso <strong>radicales.</strong></div>
 </div></section>
@@ -469,7 +582,7 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
 </div></section>
 
 <!-- ============ PRIORIZAR ============ -->
-<section class="slide chapter" data-mark="V" data-chapter="V · Priorizar"><div class="inner">
+<section class="slide chapter" data-mark="VI" data-chapter="VI · Priorizar"><div class="inner">
   <div class="kicker">De todas las fichas, ¿cuál primero?</div>
   <div class="gigante"><strong>Priorizar.</strong></div>
 </div></section>
@@ -495,7 +608,7 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
 </div></section>
 
 <!-- ============ IMPLANTAR ============ -->
-<section class="slide chapter" data-mark="VI" data-chapter="VI · Implantar"><div class="inner">
+<section class="slide chapter" data-mark="VII" data-chapter="VII · Implantar"><div class="inner">
   <div class="kicker">Del papel a enero</div>
   <div class="gigante"><strong>Implantar.</strong></div>
 </div></section>

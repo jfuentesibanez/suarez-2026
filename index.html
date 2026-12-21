@@ -69,14 +69,14 @@ body { font-family:var(--sans); background:var(--fondo); color:var(--papel); ove
 html.motion-off .chapter::after { animation:none !important; }
 
 /* Cover */
-.cover::before { content:''; position:absolute; inset:0; z-index:0; background:linear-gradient(90deg,rgba(2,4,8,.9) 0%,rgba(2,4,8,.65) 50%,rgba(2,4,8,0) 75%),url('img/cover.jpg') right center/cover #000; }
+.cover::before { content:''; position:absolute; inset:0; z-index:0; background:linear-gradient(90deg,rgba(2,4,8,.9) 0%,rgba(2,4,8,.65) 50%,rgba(2,4,8,0) 75%),url('img/cover.svg') right center/cover #070b11; }
 .cover.on::before { animation:slow-reveal 9s var(--ease) both; }
 .cover .kicker { margin-bottom:7vh; }
 .cover .gigante { font-size:clamp(46px,6.7vw,108px); max-width:1180px; }
 .cover .presenter { margin-top:6vh; padding-top:2.2vh; border-top:1px solid rgba(255,255,255,.3); width:fit-content; min-width:320px; }
 .cover .presenter b { display:block; font-size:clamp(24px,2.4vw,38px); font-weight:600; letter-spacing:-.025em; }
 .cover .presenter span { color:#d8dde3; font-size:clamp(15px,1.3vw,20px); }
-.logo-cliente { position:absolute; left:8vw; top:7vh; width:clamp(150px,15vw,230px); height:auto; z-index:3; }
+.logo-cliente { position:absolute; right:5vw; top:6vh; width:clamp(130px,13vw,210px); height:auto; z-index:3; }
 
 /* Impact */
 .impact .inner { max-width:1190px; text-align:center; }
@@ -255,7 +255,7 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
 
 
 <!-- ============ PORTADA ============ -->
-<section class="slide cover" data-chapter="Portada"><div class="inner">
+<section class="slide cover" data-chapter="Portada"><img class="logo-cliente" src="img/suarez-blanco.png" alt="+Suárez"><div class="inner">
   <div class="kicker">+Suárez · 21 de diciembre de 2026</div>
   <div class="gigante">Un año de IA.<br><strong>Y lo que viene para una <span class="crt-accent" data-text="asesoría" aria-hidden="true">asesoría</span>.</strong></div>
   <div class="presenter"><b>Consuelo Verdú · Néstor Guerra · Javier Fuentes</b><span>N Company</span></div>
